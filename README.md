@@ -9,6 +9,22 @@
 
 ---
 
+## Why MCP Agent — Python?
+
+I wanted to explore the same tool contract in a lightweight Python client and compare explicit agent loops with framework-managed orchestration.
+
+Python already has capable agent libraries, including [LangChain](https://docs.langchain.com/), LangGraph and the [Anthropic SDK](https://docs.anthropic.com/). I wanted a companion example showing how the same MCP tools can be consumed outside the Java ecosystem.
+
+| Approach | Why choose it |
+| --- | --- |
+| Anthropic SDK + MCP client | Makes the tool discovery and agent loop explicit; useful for understanding what happens under the hood. |
+| LangChain / LangGraph | Useful when orchestration, state or more complex workflows are needed. |
+| Java MCP agent | Better fit when integration belongs inside an existing JVM service. |
+
+**When I'd use it:** rapid experimentation and Python-centric AI workflows. It is a reference implementation, not a replacement for the underlying SDKs or frameworks.
+
+---
+
 ## What is MCP?
 
 The **Model Context Protocol** (MCP) is an open standard that lets AI models discover and call tools exposed by external servers — databases, APIs, file systems, internal services — in a structured, typed, and secure way.
